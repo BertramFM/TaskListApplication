@@ -15,7 +15,8 @@ public class TaskList<T extends Task> implements Iterable<T> {
 
     public List<T> filterByKeyword(String txt){
         return tasks.stream()
-                .filter(t -> t.getTitle().contains(txt) || t.getDescription().contains(txt))
+                .filter(t -> t.getTitle().toLowerCase().contains(txt.toLowerCase())
+                        || t.getDescription().toLowerCase().contains(txt.toLowerCase()))
                 .toList();
     }
 
