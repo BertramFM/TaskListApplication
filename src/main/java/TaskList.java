@@ -31,7 +31,15 @@ public class TaskList<T extends Task> implements Iterable<T> {
                 .toList();
     }
 
-    public List<T> overdueTasks(){}
+    public List<T> overdueTasks(){
+        return tasks.stream()
+                .filter(t -> t.getDueDate().isBefore(LocalDate.now()))
+                .toList();
+    }
+
+    public List<T> printTasks(List<T> listName){
+        return listName.forEach(t -> System.out.println(t));
+    }
 
     @Override
     public Iterator<T> iterator() {

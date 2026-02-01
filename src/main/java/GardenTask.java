@@ -9,4 +9,9 @@ public class GardenTask extends Task{
     public String getGardenLocation() {
         return gardenLocation;
     }
+
+    @Override
+    public String toString(){
+        return super.toString() + " : " + gardenLocation;
+    }
 }
