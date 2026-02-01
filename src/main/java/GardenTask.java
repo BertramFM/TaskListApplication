@@ -5,4 +5,8 @@ public class GardenTask extends Task{
         super(title, description, dueDate);
         this.gardenLocation = gardenLocation;
     }
+
+    public String getGardenLocation() {
+        return gardenLocation;
+    }
 }

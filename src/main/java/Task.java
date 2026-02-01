@@ -11,5 +11,15 @@ public class Task {
         this.dueDate = LocalDate.parse(dueDate);
     }
 
+    public String getTitle() {
+        return title;
+    }
 
+    public String getDescription() {
+        return description;
+    }
+
+    public LocalDate getDueDate() {
+        return dueDate;
+    }
 }
