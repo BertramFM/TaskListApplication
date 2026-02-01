@@ -37,8 +37,8 @@ public class TaskList<T extends Task> implements Iterable<T> {
                 .toList();
     }
 
-    public List<T> printTasks(List<T> listName){
-        return listName.forEach(t -> System.out.println(t));
+    public void printTasks(List<T> listName){
+        listName.forEach(t -> System.out.println(t));
     }
 
     @Override
