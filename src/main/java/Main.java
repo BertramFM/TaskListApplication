@@ -19,7 +19,7 @@ public class Main {
         tl.addTask(new GardenTask(
                 "Sweep leaves",
                 "Use the rake in the shed",
-                "2026-02-01",
+                "2026-02-02",
                 "Front yard"
         ));
 
@@ -32,16 +32,16 @@ public class Main {
 
         System.out.println("===== Filter by keyword 'branches' =====");
         tl.printTasks(tl.filterByKeyword("branches"));
-        System.out.println("===== Filter by keyword 'lambda' =====");
+        System.out.println("\n===== Filter by keyword 'lambda' =====");
         tl.printTasks(tl.filterByKeyword("lambda"));
 
-        System.out.println("===== Tasks sorted by due date =====");
+        System.out.println("\n===== Tasks sorted by due date =====");
         tl.printTasks(tl.sortByDueDate());
 
-        System.out.println("===== Tasks due today =====");
+        System.out.println("\n===== Tasks due today =====");
         tl.printTasks(tl.getTasksDueToday());
 
-        System.out.println("===== Overdue tasks =====");
+        System.out.println("\n===== Overdue tasks =====");
         tl.printTasks(tl.overdueTasks());
 
     }
